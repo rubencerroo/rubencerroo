@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ruben</h1>
-<h3 align="center">A Student from CEU San Pablo</h3>
+<h3 align="center">A Student from ULPGC</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rubencerroo&label=Visitors&color=ff0000&style=plastic" alt="rubencerroo" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rubencerroo" alt="rubencerroo" /></a> </p>
 
-- 📫 How to reach me **ruben.cerrodiaz@usp.ceu.es**
+- 📫 How to reach me **ruben.cerro101@alu.ulpgc.es**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
