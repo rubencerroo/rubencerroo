@@ -1,20 +1,27 @@
-<h1 align="center">Hi 👋, I'm Ruben</h1>
-<h3 align="center">A Student from ULPGC</h3>
+## Hola, soy Rubén 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rubencerroo&label=Visitors&color=ff0000&style=plastic" alt="rubencerroo" /> </p>
+Estudiante de Ingeniería Informática (ULPGC). Construyo y publico aplicaciones web y de escritorio que usa gente real: productos propios, webs para negocios y herramientas de sistemas.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rubencerroo" alt="rubencerroo" /></a> </p>
+📫 ruben.cerro101@alu.ulpgc.es
 
-- 📫 How to reach me **ruben.cerro101@alu.ulpgc.es**
+### Proyectos destacados
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/ruben.cerroo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ruben.cerroo" height="30" width="40" /></a>
-</p>
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| **[Toolkoa](https://toolkoa.com)** · [repo](https://github.com/rubencerroo/toolkoa-showcase) | Unas 300 herramientas web (PDF, imagen, vídeo, IA) que funcionan enteras en el navegador | React, TypeScript, WebAssembly, transformers.js, Cloudflare |
+| **[Cample](https://cample.pages.dev)** · [repo](https://github.com/rubencerroo/cample) | Lista de regalos privada con usuarios reales; la privacidad se aplica en el servidor | React, Hono, Cloudflare D1, PWA |
+| **[Números a mano](https://numeros-a-mano.pages.dev)** · [repo](https://github.com/rubencerroo/numeros-a-mano) | Plataforma de matemáticas para alumnado con discalculia, con roles y tests | React, Cloudflare D1/KV, Workers AI |
+| **[El Atlante](https://www.elatlantedesancristobal.com)** · [repo](https://github.com/rubencerroo/elAtlante) | Web y sistema de reservas en producción para un restaurante | React 19, Supabase, Cloudflare Functions |
+| **[invest](https://github.com/rubencerroo/invest)** | Motor de análisis fundamental en C: SEC EDGAR/XBRL, SQLite, DCF, Piotroski | C11, SQLite, WinHTTP, CMake |
+| **[Optu](https://github.com/rubencerroo/Optu)** | Optimizador y limpiador portable para Windows | C#, .NET 8, WPF |
+| **[teleMAria](https://github.com/rubencerroo/teleMAria)** | Envía vídeos del PC o del móvil a la tele por DLNA/UPnP | Python, PySide6, Kotlin |
+| **[Carmario](https://carmario.pages.dev)** · [repo](https://github.com/rubencerroo/carmario) | Armario digital: prendas, outfits y maletas, con borrado de fondos en el navegador | React, TypeScript, Supabase |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> </p>
+**Más en producción** (código privado): [Mono Quizz](https://monoquizz.pages.dev) (tests con IA y salas en tiempo real) · [Cartos](https://cartjos.pages.dev) (49 juegos de fiesta multijugador) · webs para clientes: [Urban E‑Cycle](https://urbanecycles.com), [Simply Store Your Stuff](https://simplystoreyourstuff.com), [Guillén García](https://guillengarciadiaz.com).
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rubencerroo&show_icons=true&theme=dark&locale=en" alt="rubencerroo" /></p>
+### Tecnologías
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rubencerroo&theme=highcontrast" alt="rubencerroo" /></p>
+**Web:** React · TypeScript · Astro · Tailwind · Vite
+**Backend y nube:** Cloudflare (Pages, Functions, D1, KV, Durable Objects, Workers AI) · Supabase · Hono · FastAPI
+**Móvil y escritorio:** Kotlin (Android) · Flutter · Electron · C# / .NET (WPF, WinForms)
+**Sistemas y datos:** C · Python · SQLite · PyMC · LightGBM
