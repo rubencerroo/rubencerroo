@@ -113,6 +113,13 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 </tr>
 </table>
 
+#### 🧪 Herramientas pequeñas
+
+| | Proyecto | Qué es |
+|---|---|---|
+| ✈️ | [**Buscador de vuelos**](https://github.com/rubencerroo/buscador-vuelos) · [web](https://buscador-vuelos.pages.dev) | Vuelos más baratos entre varios aeropuertos y fechas, con escalas en billetes separados y exportación a Excel |
+| 🌐 | [**Domain Finder**](https://github.com/rubencerroo/domainfinder) | Disponibilidad de un nombre en las ~1.400 extensiones de dominio (RDAP → WHOIS → DNS) |
+
 <details>
 <summary><b>🌐 Más en producción (código privado)</b></summary>
 <br/>
