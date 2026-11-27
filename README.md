@@ -152,17 +152,25 @@ App multimedia para **Android, Android TV, Windows y LG webOS** con versión ún
 <div align="center">
 
 **Web**<br/>
-<img src="https://skillicons.dev/icons?i=react,ts,js,astro,tailwind,vite,html,css&perline=8" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,astro,tailwind,vite,threejs,wasm,html,css&perline=10" />
 
 **Backend y nube**<br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,supabase,postgres,sqlite,nodejs,fastapi,vercel&perline=8" />
+<img src="https://skillicons.dev/icons?i=cloudflare,supabase,postgres,sqlite,nodejs,fastapi,flask,vercel&perline=8" />
 
 **Móvil, escritorio y sistemas**<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,electron,cs,dotnet,c,cpp,python&perline=9" />
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,electron,cs,dotnet,c,python&perline=8" />
 
 **Herramientas**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,windows,linux&perline=8" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,windows&perline=8" />
 
+</div>
+
+---
+
+### 📊 Actividad
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rubencerroo&theme=tokyonight&hide_border=true&locale=es" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
