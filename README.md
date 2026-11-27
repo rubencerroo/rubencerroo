@@ -100,6 +100,18 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🃏 [Cartos](https://cartjos.pages.dev)
+**49 juegos de fiesta** para jugar en grupo con varios móviles en la misma partida, con salas en tiempo real y tests end‑to‑end.
+
+<a href="https://cartjos.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-cartjos-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
+<a href="https://github.com/rubencerroo/cartos"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a>
+<img src="https://img.shields.io/badge/-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-Durable%20Objects-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white" /> <img src="https://img.shields.io/badge/-PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=white" />
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -109,7 +121,6 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 | | Proyecto | Qué es |
 |---|---|---|
 | 📝 | [**Mono Quizz**](https://monoquizz.pages.dev) | Tests generados con IA a partir de tus apuntes, con salas multijugador en tiempo real |
-| 🃏 | [**Cartos**](https://cartjos.pages.dev) | 49 juegos de fiesta para jugar con varios móviles en la misma partida |
 | 🚲 | [**Urban E‑Cycle**](https://urbanecycles.com) | Web y panel B2B para alquiler de bicis eléctricas en hoteles (cliente) |
 | 📦 | [**Simply Store Your Stuff**](https://simplystoreyourstuff.com) | Reservas de mudanzas y guardamuebles para estudiantes (cliente) |
 | 💼 | [**Guillén García**](https://guillengarciadiaz.com) | Portfolio profesional en varios idiomas (cliente) |
