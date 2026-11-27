@@ -19,7 +19,9 @@
 <td width="50%" valign="top">
 
 #### 🧰 [Toolkoa](https://toolkoa.com)
-Unas **300 herramientas web** (PDF, imagen, vídeo, audio, IA) que funcionan enteras en el navegador. Tus archivos no salen del dispositivo.
+
+<a href="https://toolkoa.com"><img src="https://raw.githubusercontent.com/rubencerroo/toolkoa-showcase/main/img/toolkoa.png" width="100%" /></a>
+**265 herramientas web** (PDF, imagen, vídeo, audio, IA) que funcionan enteras en el navegador. Tus archivos no salen del dispositivo.
 
 <a href="https://toolkoa.com"><img src="https://img.shields.io/badge/En%20vivo-toolkoa.com-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
 <a href="https://github.com/rubencerroo/toolkoa-showcase"><img src="https://img.shields.io/badge/Escaparate-repo-334155?style=flat-square&logo=github" /></a><br/>
@@ -28,33 +30,40 @@ Unas **300 herramientas web** (PDF, imagen, vídeo, audio, IA) que funcionan ent
 </td>
 <td width="50%" valign="top">
 
-#### 🎁 [Cample](https://cample.pages.dev)
-Lista de regalos privada **con usuarios reales**. Los amigos reservan regalos y el servidor garantiza que el destinatario no se entere de nada.
+#### 🃏 [Cartos](https://cartjos.pages.dev)
 
-<a href="https://cample.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-cample-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
-<a href="https://github.com/rubencerroo/cample"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
-<img src="https://img.shields.io/badge/-React-20232a?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/-Hono-e36002?style=flat-square&logo=hono&logoColor=white" /> <img src="https://img.shields.io/badge/-Cloudflare%20D1-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=white" />
+<a href="https://cartjos.pages.dev"><img src="https://raw.githubusercontent.com/rubencerroo/cartos/main/docs/captura.png" width="100%" /></a>
+**49 juegos de fiesta** para jugar en grupo con varios móviles en la misma partida, con salas en tiempo real y tests end‑to‑end.
+
+<a href="https://cartjos.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-cartjos-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
+<a href="https://github.com/rubencerroo/cartos"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a>
+<img src="https://img.shields.io/badge/-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-Durable%20Objects-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white" /> <img src="https://img.shields.io/badge/-PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=white" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 [RobotBase](https://github.com/rubencerroo/robotbase)
-App Android propia para un **robot aspirador Xiaomi**: protocolo Miio local (UDP + AES), respaldo por la nube, mapa en vivo, zonas y rutinas.
-
-<a href="https://github.com/rubencerroo/robotbase"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
-<img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/-Android-3ddc84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/-IoT-334155?style=flat-square&logo=xiaomi&logoColor=white" /> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white" />
-
-</td>
-<td width="50%" valign="top">
-
 #### 🍽️ [El Atlante de San Cristóbal](https://www.elatlantedesancristobal.com)
+
+<a href="https://www.elatlantedesancristobal.com"><img src="https://raw.githubusercontent.com/rubencerroo/elAtlante/master/docs/captura.jpg" width="100%" /></a>
 Web y **sistema de reservas en producción** para un restaurante, con panel de administración, confirmación por email y varios idiomas.
 
 <a href="https://www.elatlantedesancristobal.com"><img src="https://img.shields.io/badge/En%20vivo-elatlante-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
 <a href="https://github.com/rubencerroo/elAtlante"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
 <img src="https://img.shields.io/badge/-React%2019-20232a?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/-Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/-i18next-26a69a?style=flat-square&logo=i18next&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎁 [Cample](https://cample.pages.dev)
+
+<a href="https://cample.pages.dev"><img src="https://raw.githubusercontent.com/rubencerroo/cample/main/docs/captura.png" width="100%" /></a>
+Lista de regalos privada **con usuarios reales**. Los amigos reservan regalos y el servidor garantiza que el destinatario no se entere de nada.
+
+<a href="https://cample.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-cample-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
+<a href="https://github.com/rubencerroo/cample"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
+<img src="https://img.shields.io/badge/-React-20232a?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/-Hono-e36002?style=flat-square&logo=hono&logoColor=white" /> <img src="https://img.shields.io/badge/-Cloudflare%20D1-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=white" />
 
 </td>
 </tr>
@@ -111,12 +120,11 @@ App multimedia para **Android, Android TV, Windows y LG webOS** con versión ún
 </td>
 <td width="50%" valign="top">
 
-#### 🃏 [Cartos](https://cartjos.pages.dev)
-**49 juegos de fiesta** para jugar en grupo con varios móviles en la misma partida, con salas en tiempo real y tests end‑to‑end.
+#### 🤖 [RobotBase](https://github.com/rubencerroo/robotbase)
+App Android propia para un **robot aspirador Xiaomi**: protocolo Miio local (UDP + AES), respaldo por la nube, mapa en vivo, zonas y rutinas.
 
-<a href="https://cartjos.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-cartjos-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
-<a href="https://github.com/rubencerroo/cartos"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a>
-<img src="https://img.shields.io/badge/-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-Durable%20Objects-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white" /> <img src="https://img.shields.io/badge/-PWA-5a0fc8?style=flat-square&logo=pwa&logoColor=white" />
+<a href="https://github.com/rubencerroo/robotbase"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
+<img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/-Android-3ddc84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/-IoT-334155?style=flat-square&logo=xiaomi&logoColor=white" /> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white" />
 
 </td>
 </tr>
