@@ -120,9 +120,9 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 | | Proyecto | Qué es |
 |---|---|---|
 | 📝 | [**Mono Quizz**](https://monoquizz.pages.dev) | Tests generados con IA a partir de tus apuntes, con salas multijugador en tiempo real |
-| 🚲 | [**Urban E‑Cycle**](https://urbanecycles.com) | Web y panel B2B para alquiler de bicis eléctricas en hoteles (cliente) |
-| 📦 | [**Simply Store Your Stuff**](https://simplystoreyourstuff.com) | Reservas de mudanzas y guardamuebles para estudiantes (cliente) |
-| 💼 | [**Guillén García**](https://guillengarciadiaz.com) | Portfolio profesional en varios idiomas (cliente) |
+| 🚲 | [**Urban E‑Cycle**](https://urbanecycles.com) | Web y panel B2B para alquiler de bicis eléctricas en hoteles |
+| 📦 | [**Simply Store Your Stuff**](https://simplystoreyourstuff.com) | Reservas de mudanzas y guardamuebles para estudiantes |
+| 💼 | [**Guillén García**](https://guillengarciadiaz.com) | Portfolio profesional en varios idiomas |
 
 </details>
 
