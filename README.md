@@ -147,15 +147,4 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 
 </div>
 
----
-
-### 📊 Actividad
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rubencerroo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=es" />
-  <img height="170" src="https://streak-stats.demolab.com?user=rubencerroo&theme=tokyonight&hide_border=true&locale=es" />
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rubencerroo&theme=tokyo-night&hide_border=true&area=true" />
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
