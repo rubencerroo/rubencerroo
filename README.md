@@ -100,7 +100,16 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+#### 📺 [Cartube](https://github.com/rubencerroo/cartube-showcase)
+App multimedia para **Android, Android TV, Windows y LG webOS** con versión única, mesh local cifrada entre dispositivos y actualizaciones firmadas. Uso privado.
+
+<a href="https://github.com/rubencerroo/cartube-showcase"><img src="https://img.shields.io/badge/Escaparate-repo-334155?style=flat-square&logo=github" /></a><br/>
+<img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/-Compose-4285f4?style=flat-square&logo=jetpackcompose&logoColor=white" /> <img src="https://img.shields.io/badge/-Electron-47848f?style=flat-square&logo=electron&logoColor=white" /> <img src="https://img.shields.io/badge/-webOS-a50034?style=flat-square&logo=lg&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
 
 #### 🃏 [Cartos](https://cartjos.pages.dev)
 **49 juegos de fiesta** para jugar en grupo con varios móviles en la misma partida, con salas en tiempo real y tests end‑to‑end.
