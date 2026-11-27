@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:a855f7&height=240&section=header&text=Rub%C3%A9n%20Cerro&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20ULPGC&descAlignY=58&descSize=24&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0f2a4a,100:1d4ed8&height=240&section=header&text=Rub%C3%A9n%20Cerro&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20ULPGC&descAlignY=58&descSize=24&animation=fadeIn" width="100%" />
 
 <p>
   <a href="mailto:ruben.cerro101@alu.ulpgc.es"><img src="https://img.shields.io/badge/Email-ruben.cerro101%40alu.ulpgc.es-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -256,4 +256,4 @@ App Android propia para un **robot aspirador Xiaomi**: protocolo Miio local (UDP
   <img src="https://streak-stats.demolab.com?user=rubencerroo&theme=tokyonight&hide_border=true&locale=es" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6366f1,100:0ea5e9&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:0f2a4a,100:0b1120&height=120&section=footer" width="100%" />
