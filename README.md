@@ -5,7 +5,7 @@
 <p>
   <a href="mailto:ruben.cerro101@alu.ulpgc.es"><img src="https://img.shields.io/badge/Email-ruben.cerro101%40alu.ulpgc.es-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Las%20Palmas-Espa%C3%B1a-334155?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=rubencerroo&label=Visitas&color=0ea5e9&style=for-the-badge" />
+
 </p>
 
 </div>
