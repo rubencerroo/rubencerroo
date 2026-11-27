@@ -12,15 +12,6 @@
 
 ---
 
-### 🧭 Sobre mí
-
-- 🚀 Me gusta llevar las ideas **hasta producción**: dominio, despliegue, usuarios y mantenimiento.
-- 🏪 He hecho webs y sistemas de reservas para **negocios reales**: un restaurante, una empresa de alquiler de e‑bikes y otra de mudanzas.
-- 🧠 Me interesa la **IA que se ejecuta en el navegador** (WebAssembly, transformers.js, MediaPipe) y los datos (modelos bayesianos, backtesting).
-- 🛠️ Además de web, programo en C, C#, Kotlin y Python cuando el problema lo pide.
-
----
-
 ### ⭐ Proyectos destacados
 
 <table>
