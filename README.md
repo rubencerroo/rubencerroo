@@ -40,12 +40,11 @@ Lista de regalos privada **con usuarios reales**. Los amigos reservan regalos y 
 <tr>
 <td width="50%" valign="top">
 
-#### 🔢 [Números a mano](https://numeros-a-mano.pages.dev)
-Plataforma de matemáticas para **alumnado con discalculia**, con roles de alumna, profesora y familia y una batería de tests.
+#### 🤖 [RobotBase](https://github.com/rubencerroo/robotbase)
+App Android propia para un **robot aspirador Xiaomi**: protocolo Miio local (UDP + AES), respaldo por la nube, mapa en vivo, zonas y rutinas.
 
-<a href="https://numeros-a-mano.pages.dev"><img src="https://img.shields.io/badge/En%20vivo-numeros--a--mano-22c55e?style=flat-square&logo=cloudflare&logoColor=white" /></a>
-<a href="https://github.com/rubencerroo/numeros-a-mano"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
-<img src="https://img.shields.io/badge/-React-20232a?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/-D1%20%2B%20KV-f38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/-Workers%20AI-f38020?style=flat-square&logo=cloudflare&logoColor=white" />
+<a href="https://github.com/rubencerroo/robotbase"><img src="https://img.shields.io/badge/C%C3%B3digo-repo-334155?style=flat-square&logo=github" /></a><br/>
+<img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/-Android-3ddc84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/-IoT-334155?style=flat-square&logo=xiaomi&logoColor=white" /> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white" />
 
 </td>
 <td width="50%" valign="top">
