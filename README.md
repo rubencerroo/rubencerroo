@@ -119,6 +119,9 @@ Armario digital multiusuario: prendas, outfits, diario y maletas, con **borrado 
 |---|---|---|
 | ✈️ | [**Buscador de vuelos**](https://github.com/rubencerroo/buscador-vuelos) · [web](https://buscador-vuelos.pages.dev) | Vuelos más baratos entre varios aeropuertos y fechas, con escalas en billetes separados y exportación a Excel |
 | 🌐 | [**Domain Finder**](https://github.com/rubencerroo/domainfinder) | Disponibilidad de un nombre en las ~1.400 extensiones de dominio (RDAP → WHOIS → DNS) |
+| 🎵 | [**LetraSpoti**](https://github.com/rubencerroo/letraspoti) | Letra sincronizada de lo que suena en Spotify, en PC y Android, con opción de mandarla a la tele LG |
+| 📬 | [**Mail Classifier**](https://github.com/rubencerroo/mail-classifier) | Clasifica el correo de Outlook con un LLM y lo muestra en un panel web |
+| 🏝️ | [**Sitios de Gran Canaria**](https://github.com/rubencerroo/sitios-canarias) · [web](https://sitios-canarias.pages.dev) | Votación entre amigos de sitios a visitar, con ranking en directo y mapa |
 
 <details>
 <summary><b>🌐 Más en producción (código privado)</b></summary>
