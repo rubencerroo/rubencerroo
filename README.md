@@ -138,7 +138,7 @@ App Android propia para un **robot aspirador Xiaomi**: protocolo Miio local (UDP
 | 🌐 | [**Domain Finder**](https://github.com/rubencerroo/domainfinder) | Disponibilidad de un nombre en las ~1.400 extensiones de dominio (RDAP → WHOIS → DNS) |
 | 🎵 | [**LetraSpoti**](https://github.com/rubencerroo/letraspoti) | Letra sincronizada de lo que suena en Spotify, en PC y Android, con opción de mandarla a la tele LG |
 | 📬 | [**Mail Classifier**](https://github.com/rubencerroo/mail-classifier) | Clasifica el correo de Outlook con un LLM y lo muestra en un panel web |
-| ♠️ | [**Banca de Póker**](https://github.com/rubencerroo/banca-poker) · [web](https://pokerlosreales.pages.dev) | Liquidación de timbas entre amigos con 4 modos de reparto, historial y auditoría |
+| ♠️ | [**Banca de Póker**](https://github.com/rubencerroo/banca-poker) | Liquidación de timbas entre amigos con 4 modos de reparto, historial y auditoría |
 | 🏝️ | [**Sitios de Gran Canaria**](https://github.com/rubencerroo/sitios-canarias) · [web](https://sitios-canarias.pages.dev) | Votación entre amigos de sitios a visitar, con ranking en directo y mapa |
 
 <details>
