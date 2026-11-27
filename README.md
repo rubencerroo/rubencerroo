@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rub%C3%A9n%20Cerro&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20ULPGC&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Apps+web+en+producci%C3%B3n+con+usuarios+reales;React+%C2%B7+TypeScript+%C2%B7+Cloudflare+%C2%B7+Supabase;IA+que+se+ejecuta+en+el+navegador;Tambi%C3%A9n+C%2C+C%23%2C+Kotlin+y+Python" alt="Typing SVG" /></a>
-
 <p>
   <a href="mailto:ruben.cerro101@alu.ulpgc.es"><img src="https://img.shields.io/badge/Email-ruben.cerro101%40alu.ulpgc.es-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Las%20Palmas-Espa%C3%B1a-334155?style=for-the-badge&logo=googlemaps&logoColor=white" />
